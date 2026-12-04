@@ -1,0 +1,26 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Local secrets
+.env
+*.local
+# Holds DB / mail passwords - each developer creates it from the template in README.md
+backend/src/main/resources/application.yml
+backend/src/main/resources/application-*.yml
+
+# Claude Code settings (never committed)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
